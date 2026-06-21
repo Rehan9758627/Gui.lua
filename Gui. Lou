@@ -1,0 +1,291 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+
+designed using localmaze gui creator
+]=]
+
+-- Instances: 18 | Scripts: 4 | Modules: 0 | Tags: 0
+local LMG2L = {};
+
+-- Players.anomaligemec.PlayerGui.ScreenGui
+LMG2L["ScreenGui_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["ScreenGui_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame
+LMG2L["Frame_2"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["Frame_2"]["BorderSizePixel"] = 0;
+LMG2L["Frame_2"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["Frame_2"]["Size"] = UDim2.new(0, 362, 0, 416);
+LMG2L["Frame_2"]["Position"] = UDim2.new(0, 376, 0, -18);
+LMG2L["Frame_2"]["BorderColor3"] = Color3.fromRGB(0, 255, 28);
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.Frame4
+LMG2L["Frame4_3"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame4_3"]["BorderSizePixel"] = 0;
+LMG2L["Frame4_3"]["BackgroundColor3"] = Color3.fromRGB(61, 255, 0);
+LMG2L["Frame4_3"]["Size"] = UDim2.new(0, 364, 0, 4);
+LMG2L["Frame4_3"]["Position"] = UDim2.new(0, -2, 0, 412);
+LMG2L["Frame4_3"]["Name"] = [[Frame4]];
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.Frame5
+LMG2L["Frame5_4"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame5_4"]["BorderSizePixel"] = 0;
+LMG2L["Frame5_4"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 28);
+LMG2L["Frame5_4"]["Size"] = UDim2.new(0, 362, 0, 4);
+LMG2L["Frame5_4"]["Position"] = UDim2.new(0, 0, 0, 54);
+LMG2L["Frame5_4"]["Name"] = [[Frame5]];
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton2
+LMG2L["TextButton2_5"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton2_5"]["TextWrapped"] = true;
+LMG2L["TextButton2_5"]["BorderSizePixel"] = 2;
+LMG2L["TextButton2_5"]["TextScaled"] = true;
+LMG2L["TextButton2_5"]["TextColor3"] = Color3.fromRGB(0, 255, 16);
+LMG2L["TextButton2_5"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextButton2_5"]["Size"] = UDim2.new(0, 72, 0, 32);
+LMG2L["TextButton2_5"]["BorderColor3"] = Color3.fromRGB(33, 255, 0);
+LMG2L["TextButton2_5"]["Text"] = [[particle]];
+LMG2L["TextButton2_5"]["Name"] = [[TextButton2]];
+LMG2L["TextButton2_5"]["Position"] = UDim2.new(0, 92, 0, 66);
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton2.LocalScript
+LMG2L["LocalScript_6"] = Instance.new("LocalScript", LMG2L["TextButton2_5"]);
+
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.Frame9
+LMG2L["Frame9_7"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame9_7"]["BorderSizePixel"] = 0;
+LMG2L["Frame9_7"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 24);
+LMG2L["Frame9_7"]["Size"] = UDim2.new(0, 2, 0, 34);
+LMG2L["Frame9_7"]["Position"] = UDim2.new(0, 8, 0, 66);
+LMG2L["Frame9_7"]["Name"] = [[Frame9]];
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton3
+LMG2L["TextButton3_8"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton3_8"]["TextWrapped"] = true;
+LMG2L["TextButton3_8"]["BorderSizePixel"] = 2;
+LMG2L["TextButton3_8"]["TextScaled"] = true;
+LMG2L["TextButton3_8"]["TextColor3"] = Color3.fromRGB(29, 255, 0);
+LMG2L["TextButton3_8"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextButton3_8"]["Size"] = UDim2.new(0, 72, 0, 32);
+LMG2L["TextButton3_8"]["BorderColor3"] = Color3.fromRGB(0, 255, 8);
+LMG2L["TextButton3_8"]["Text"] = [[decalspam]];
+LMG2L["TextButton3_8"]["Name"] = [[TextButton3]];
+LMG2L["TextButton3_8"]["Position"] = UDim2.new(0, 176, 0, 66);
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton3.LocalScript
+LMG2L["LocalScript_9"] = Instance.new("LocalScript", LMG2L["TextButton3_8"]);
+
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton
+LMG2L["TextButton_a"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton_a"]["TextWrapped"] = true;
+LMG2L["TextButton_a"]["BorderSizePixel"] = 2;
+LMG2L["TextButton_a"]["TextScaled"] = true;
+LMG2L["TextButton_a"]["TextColor3"] = Color3.fromRGB(0, 255, 64);
+LMG2L["TextButton_a"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextButton_a"]["Size"] = UDim2.new(0, 72, 0, 32);
+LMG2L["TextButton_a"]["BorderColor3"] = Color3.fromRGB(17, 255, 0);
+LMG2L["TextButton_a"]["Text"] = [[skybox]];
+LMG2L["TextButton_a"]["Position"] = UDim2.new(0, 12, 0, 66);
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton.LocalScript
+LMG2L["LocalScript_b"] = Instance.new("LocalScript", LMG2L["TextButton_a"]);
+
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton4
+LMG2L["TextButton4_c"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton4_c"]["TextWrapped"] = true;
+LMG2L["TextButton4_c"]["BorderSizePixel"] = 2;
+LMG2L["TextButton4_c"]["TextScaled"] = true;
+LMG2L["TextButton4_c"]["TextColor3"] = Color3.fromRGB(0, 255, 24);
+LMG2L["TextButton4_c"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+LMG2L["TextButton4_c"]["Size"] = UDim2.new(0, 72, 0, 34);
+LMG2L["TextButton4_c"]["BorderColor3"] = Color3.fromRGB(0, 255, 32);
+LMG2L["TextButton4_c"]["Text"] = [[sound]];
+LMG2L["TextButton4_c"]["Name"] = [[TextButton4]];
+LMG2L["TextButton4_c"]["Position"] = UDim2.new(0, 268, 0, 66);
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton4.LocalScript
+LMG2L["LocalScript_d"] = Instance.new("LocalScript", LMG2L["TextButton4_c"]);
+
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.Frame6
+LMG2L["Frame6_e"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame6_e"]["BorderSizePixel"] = 0;
+LMG2L["Frame6_e"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 88);
+LMG2L["Frame6_e"]["Size"] = UDim2.new(0, 4, 0, 414);
+LMG2L["Frame6_e"]["Position"] = UDim2.new(0, -2, 0, 0);
+LMG2L["Frame6_e"]["Name"] = [[Frame6]];
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.Frame3
+LMG2L["Frame3_f"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame3_f"]["BorderSizePixel"] = 0;
+LMG2L["Frame3_f"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 76);
+LMG2L["Frame3_f"]["Size"] = UDim2.new(0, 362, 0, 4);
+LMG2L["Frame3_f"]["Name"] = [[Frame3]];
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextLabel
+LMG2L["TextLabel_10"] = Instance.new("TextLabel", LMG2L["Frame_2"]);
+LMG2L["TextLabel_10"]["TextWrapped"] = true;
+LMG2L["TextLabel_10"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_10"]["TextScaled"] = true;
+LMG2L["TextLabel_10"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_10"]["TextColor3"] = Color3.fromRGB(113, 255, 0);
+LMG2L["TextLabel_10"]["BackgroundTransparency"] = 1;
+LMG2L["TextLabel_10"]["Size"] = UDim2.new(0, 324, 0, 32);
+LMG2L["TextLabel_10"]["Text"] = [[Rehangui]];
+LMG2L["TextLabel_10"]["Position"] = UDim2.new(0, 20, 0, 12);
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.UIDragDetector
+LMG2L["UIDragDetector_11"] = Instance.new("UIDragDetector", LMG2L["Frame_2"]);
+
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.Frame2
+LMG2L["Frame2_12"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame2_12"]["BorderSizePixel"] = 0;
+LMG2L["Frame2_12"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 72);
+LMG2L["Frame2_12"]["Size"] = UDim2.new(0, 4, 0, 418);
+LMG2L["Frame2_12"]["Position"] = UDim2.new(0, 360, 0, 0);
+LMG2L["Frame2_12"]["Name"] = [[Frame2]];
+
+
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton2.LocalScript
+local function C_6()
+    local script = LMG2L["LocalScript_6"];
+    local IMAGE_ID = "rbxassetid://115966625784748"    
+    local player = game.Players.LocalPlayer    
+    
+    local function addParticles(character)    
+        for _, part in pairs(character:GetChildren()) do    
+            if part:IsA("BasePart") then    
+                local attachment = Instance.new("Attachment")    
+                attachment.Parent = part    
+    
+                local emitter = Instance.new("ParticleEmitter")    
+                emitter.Parent = attachment    
+    
+                emitter.Texture = IMAGE_ID    
+                emitter.Rate = 8    
+                emitter.Lifetime = NumberRange.new(2)    
+                emitter.Speed = NumberRange.new(3)    
+                emitter.VelocitySpread = 0    
+                emitter.Rotation = NumberRange.new(0)    
+                emitter.RotSpeed = NumberRange.new(0)    
+                emitter.Acceleration = Vector3.new(0, 2, 0)    
+                emitter.Size = NumberSequence.new(2)    
+            end    
+        end    
+    end    
+    
+    -- Ganti "Button" dengan nama tombol GUI kamu    
+    local button = script.Parent    
+    
+    button.MouseButton1Click:Connect(function()    
+        if player.Character then    
+            addParticles(player.Character)    
+        end    
+    end)    
+end;
+task.spawn(C_6);
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton3.LocalScript
+local function C_9()
+    local script = LMG2L["LocalScript_9"];
+    local button = script.Parent    
+    
+    button.MouseButton1Click:Connect(function()    
+    
+        local imageId = "rbxassetid://115966625784748"    
+    
+        for _, obj in pairs(workspace:GetDescendants()) do    
+            if obj:IsA("BasePart") then    
+    
+                local faces = {    
+                    Enum.NormalId.Front,    
+                    Enum.NormalId.Back,    
+                    Enum.NormalId.Left,    
+                    Enum.NormalId.Right,    
+                    Enum.NormalId.Top,    
+                    Enum.NormalId.Bottom    
+                }    
+    
+                for _, face in pairs(faces) do    
+                    local decal = Instance.new("Decal")    
+                    decal.Texture = imageId    
+                    decal.Face = face    
+                    decal.Parent = obj    
+                end    
+    
+            end    
+        end    
+    
+    end)    
+end;
+task.spawn(C_9);
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_b()
+    local script = LMG2L["LocalScript_b"];
+    local button = script.Parent    
+    local Lighting = game:GetService("Lighting")    
+    
+    button.MouseButton1Click:Connect(function()    
+    
+        local oldSky = Lighting:FindFirstChildOfClass("Sky")    
+        if oldSky then    
+            oldSky:Destroy()    
+        end    
+    
+        local sky = Instance.new("Sky")    
+    
+        sky.SkyboxBk = "rbxassetid://115966625784748"    
+        sky.SkyboxDn = "rbxassetid://115966625784748"    
+        sky.SkyboxFt = "rbxassetid://115966625784748"    
+        sky.SkyboxLf = "rbxassetid://115966625784748"    
+        sky.SkyboxRt = "rbxassetid://115966625784748"    
+        sky.SkyboxUp = "rbxassetid://115966625784748"    
+    
+        sky.Parent = Lighting    
+    
+    end)    
+end;
+task.spawn(C_b);
+-- Players.anomaligemec.PlayerGui.ScreenGui.Frame.TextButton4.LocalScript
+local function C_d()
+    local script = LMG2L["LocalScript_d"];
+    local button = script.Parent    
+    local sound = Instance.new("Sound")    
+    
+    sound.SoundId = "rbxassetid://5409360995"    
+    sound.Volume = 91    
+    sound.Looped = true    
+    sound.Parent = workspace    
+    
+    button.MouseButton1Click:Connect(function()    
+        sound:Play()    
+    end)    
+end;
+task.spawn(C_d);
+
+return LMG2L["ScreenGui_1"], require;
